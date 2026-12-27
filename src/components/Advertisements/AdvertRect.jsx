@@ -22,6 +22,8 @@ export const AdvertRect = ({ img, link }) => {
         </Typography>
         <a href={link}>
           <Image
+            title="Advertisement"
+            alt="Advertisement"
             src={img}
             height={100}
             width={900}

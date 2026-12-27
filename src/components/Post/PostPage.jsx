@@ -12,7 +12,7 @@ import useDateFormat from "@/hooks/useDateFormat";
 export const PostPage = ({ post }) => {
   const slug = `${INIT_URI}/post/${post?.categories[0]?.slug}/${post?.slug}/${post?.id}`;
   const filteredCategory = post?.categories?.filter(
-    (category) => !EXCLUDEDCATEGORIES.includes(category.name)
+    (category) => !EXCLUDEDCATEGORIES.includes(category.name),
   );
 
   const contentLines = post?.content?.split("\n").length || 0;
@@ -89,7 +89,7 @@ export const PostPage = ({ post }) => {
                       {useDecodeHtml(filteredCategory[0]?.name)}
                     </Typography>
                     {` • ${useReadingTime(post?.content)} • ${useDateFormat(
-                      post?.modified
+                      post?.modified,
                     )}`}
                   </Typography>
                   <Sharing text={useDecodeHtml(post?.title)} slug={slug} />
@@ -115,6 +115,8 @@ export const PostPage = ({ post }) => {
                         layout="fill"
                         objectFit="cover"
                         objectPosition="center"
+                        alt={post?.title}
+                        title={post?.title}
                       />
                     </Box>
                   )}

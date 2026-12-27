@@ -1,4 +1,4 @@
-import { CATMENU, INIT_URI, MOREMENU, SOCIALS } from "@/constant";
+import { CATMENU, INIT_URI, MOREMENU } from "@/constant";
 import { Facebook, LinkedIn, RssFeed, X, YouTube } from "@mui/icons-material";
 import { Box, Container, Grid, IconButton, Typography } from "@mui/material";
 import Image from "next/image";
@@ -25,6 +25,8 @@ export const Footer = () => {
                   layout="intrinsic"
                   height={120}
                   width={220}
+                  alt="CSR Voice logo"
+                  title="CSR Voice logo"
                 />
               </a>
               <Box
@@ -35,27 +37,47 @@ export const Footer = () => {
                   mb: { xs: 5, md: 0 },
                 }}
               >
-                <a href="https://ne-np.facebook.com/mycsrvoice">
+                <a
+                  href="https://facebook.com/mycsrvoice"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <IconButton sx={{ border: "0.9px solid #e8e8e8" }}>
                     <Facebook sx={{ color: "#1877F2" }} />
                   </IconButton>
                 </a>
-                <a href="https://twitter.com/CsrVoice">
+                <a
+                  href="https://twitter.com/CsrVoice"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <IconButton sx={{ border: "0.9px solid #e8e8e8" }}>
                     <X sx={{ color: "#000000" }} />
                   </IconButton>
                 </a>
-                <a href="https://www.youtube.com/channel/UCAy0c5dC5yy-wcTxqgujMhA">
+                <a
+                  href="https://www.youtube.com/channel/UCAy0c5dC5yy-wcTxqgujMhA"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <IconButton sx={{ border: "0.9px solid #e8e8e8" }}>
                     <YouTube sx={{ color: "#FF0000" }} />
                   </IconButton>
                 </a>
-                <a href="http://www.linkedin.com/in/csr-voice-049410232">
+                <a
+                  href="http://www.linkedin.com/in/csr-voice-049410232"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <IconButton sx={{ border: "0.9px solid #e8e8e8" }}>
                     <LinkedIn sx={{ color: "#0A66C2" }} />
                   </IconButton>
                 </a>
-                <a href={`${INIT_URI}rss.xml`}>
+                <a
+                  href={`${INIT_URI}rss.xml`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <IconButton sx={{ border: "0.9px solid #e8e8e8" }}>
                     <RssFeed sx={{ color: "#666666" }} />
                   </IconButton>
@@ -141,7 +163,7 @@ export const Footer = () => {
               sx={{ fontSize: "14px", color: "#41444B" }}
               className="font-normal"
             >
-              Powdered by ©{" "}
+              Powered by ©{" "}
               <Box
                 component={"a"}
                 href="https://snowchildstudio.com"

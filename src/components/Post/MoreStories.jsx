@@ -14,7 +14,7 @@ export const MoreStories = ({ content20, content40 }) => {
   const getData = async () => {
     try {
       const postsResponse = await axios.get(
-        `${API_URL}/wp-json/custom/v1/posts/format/standard?page=1&per_page=${size}`
+        `${API_URL}/wp-json/custom/v1/posts/format/standard?page=1&per_page=${size}`,
       );
       setData(postsResponse?.data?.data);
     } catch (err) {
@@ -76,6 +76,8 @@ export const MoreStories = ({ content20, content40 }) => {
                         layout="fill"
                         objectFit="cover"
                         objectPosition="center"
+                        alt={item?.title}
+                        title={item?.title}
                       />
                     </Box>
                   </a>

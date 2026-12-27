@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from "react";
-import { Box, Container, Grid, Typography } from "@mui/material";
+import { Box, Container, Grid } from "@mui/material";
 import axios from "axios";
 import Image from "next/image";
-import { API_URL, EXCLUDEDCATEGORIES } from "@/constant";
+import { API_URL } from "@/constant";
 import { VideoCont } from "./VideoCont";
 import { HeadingTypography } from "../Typographies/HeadingTypography";
 import { TypographyOne } from "../Typographies/TypographyOne";
@@ -19,11 +19,11 @@ export const Interviews = () => {
     setLoading(true);
     try {
       const response = await axios.get(
-        `${API_URL}/wp-json/custom/v1/posts/category/home-interviews/format/standard?page=1&per_page=2`
+        `${API_URL}/wp-json/custom/v1/posts/category/home-interviews/format/standard?page=1&per_page=2`,
       );
       setPosts(response?.data?.data || []);
       setFilteredCategories(
-        useFilteredCategories(response?.data?.data[0]?.categories)
+        useFilteredCategories(response?.data?.data[0]?.categories),
       );
     } catch (error) {
       console.error("Error fetching category articles:", error);
@@ -75,6 +75,8 @@ export const Interviews = () => {
                       layout="fill"
                       objectFit="cover"
                       objectPosition="center"
+                      alt={posts[0].title}
+                      title={posts[0].title}
                     />
                     <Box
                       sx={{
@@ -87,17 +89,6 @@ export const Interviews = () => {
                         backdropFilter: "blur(1.5px)",
                       }}
                     >
-                      <Typography
-                        fontSize="12px"
-                        sx={{
-                          color: "transparent",
-                          mt: 2,
-                          mb: 1,
-                          pointerEvents: "none",
-                        }}
-                      >
-                        4d616e616e
-                      </Typography>
                       {/* Post Title */}
                       <TypographyOne posts={posts} />
 

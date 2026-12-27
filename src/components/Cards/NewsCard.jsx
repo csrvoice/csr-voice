@@ -8,7 +8,7 @@ import { EXCLUDEDCATEGORIES } from "@/constant";
 
 export const NewsCard = ({ news }) => {
   const filteredCategory = news?.categories?.filter(
-    (category) => !EXCLUDEDCATEGORIES.includes(category.name)
+    (category) => !EXCLUDEDCATEGORIES.includes(category.name),
   );
   return (
     <>
@@ -53,6 +53,7 @@ export const NewsCard = ({ news }) => {
                 objectFit="cover"
                 objectPosition="center"
                 alt={news?.title}
+                title={news?.title}
               />
             </Box>
           </a>

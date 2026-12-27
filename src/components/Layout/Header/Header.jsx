@@ -68,6 +68,8 @@ export const Header = () => {
               <a href="/">
                 <Image
                   unoptimized
+                  alt="CSR Voice logo"
+                  title="CSR Voice logo"
                   src={"/images/csr.png"}
                   layout="intrinsic"
                   height={68}

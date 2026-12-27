@@ -58,6 +58,8 @@ export const TopContainer = ({ posts, homeLatestStories }) => {
                   href={`/post/${filteredCategory[0]?.slug}/${posts[0]?.slug}/${posts[0]?.id}`}
                 >
                   <Image
+                    alt={posts[0]?.title}
+                    title={posts[0]?.title}
                     unoptimized
                     src={
                       posts[0]?.featured_image === null
@@ -86,17 +88,6 @@ export const TopContainer = ({ posts, homeLatestStories }) => {
                     backdropFilter: "blur(1.5px)",
                   }}
                 >
-                  <Typography
-                    fontSize="12px"
-                    sx={{
-                      color: "transparent",
-                      mt: 2,
-                      mb: 1,
-                      pointerEvents: "none",
-                    }}
-                  >
-                    4d616e616e
-                  </Typography>
                   {/* Title of the Post */}
                   <TypographyOne posts={posts} />
                   {/* Subheading of the Post */}
@@ -148,6 +139,8 @@ export const TopContainer = ({ posts, homeLatestStories }) => {
                       >
                         <Image
                           unoptimized
+                          alt={item?.title}
+                          title={item?.title}
                           src={
                             item?.featured_image === null
                               ? "/images/fallbackTwo.png"

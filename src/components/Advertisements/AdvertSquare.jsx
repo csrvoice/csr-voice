@@ -26,6 +26,8 @@ export const AdvertSquare = ({ img }) => {
             width={320}
             layout="intrinsic"
             unoptimized
+            alt="Advertisement"
+            title="Advertisement"
           />
           {/* </a> */}
         </Box>
