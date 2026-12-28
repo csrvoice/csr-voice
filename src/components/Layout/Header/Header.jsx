@@ -23,6 +23,7 @@ import {
   ExpandMore,
 } from "@mui/icons-material";
 import { Search } from "../Search/Search";
+import { SearchStories } from "../Search/SearchStories";
 
 const style = {
   position: "absolute",
@@ -31,7 +32,7 @@ const style = {
   transform: "translate(-50%, -50%)",
   width: { xs: "90%", md: 400 },
   bgcolor: "background.paper",
-  borderRadius: "100px",
+  borderRadius: "10px",
   boxShadow: 24,
 };
 
@@ -213,6 +214,7 @@ export const Header = () => {
       >
         <Box sx={style}>
           <Search modalOpen={modalOpen} setModalOpen={setModalOpen} />
+          <SearchStories />
         </Box>
       </Modal>
       {/* Sectors Dropdown Menu */}

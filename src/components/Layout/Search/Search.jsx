@@ -77,8 +77,21 @@ export const Search = ({ setModalOpen }) => {
 
   return (
     <>
-      <Box sx={{ display: "flex", flexDirection: "column", px: 1.5, py: 0.5 }}>
-        <Box sx={{ display: "flex", alignItems: "center" }}>
+      <Box
+        sx={{
+          display: "flex",
+          flexDirection: "column",
+          px: 1.5,
+          pt: 1,
+          pb: 0.5,
+        }}
+      >
+        <Box
+          sx={{
+            display: "flex",
+            alignItems: "center",
+          }}
+        >
           <InputBase
             placeholder="Search Posts..."
             className="font-normal"
